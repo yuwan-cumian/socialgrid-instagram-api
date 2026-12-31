@@ -3,7 +3,9 @@
 Zero-dependency **Python** and **Node.js** clients, CLI, n8n workflow templates, and Claude Code / Codex `SKILL.md` for **[SocialGrid API](https://socialgridapi.social)** — a synchronous high-throughput REST API for public **Instagram**, **Meta Ad Library (EU DSA)**, **LinkedIn**, and **Facebook** data.
 
 - **Website & Instant 30s Free Test Key**: https://socialgridapi.social
-- **Direct Engineering, Sales & Volume Discounts**: [`api@socialgridapi.social`](mailto:api@socialgridapi.social)
+- **Hosted Remote HTTP MCP Server**: [`https://api.socialgridapi.social/mcp`](https://socialgridapi.social/claude-duet-cowork-social-connector/) (17 tools, free `tools/list` discovery)
+- **Direct Telegram Sales & Engineering**: [`@socialgridapi`](https://t.me/socialgridapi)
+- **Direct Email**: [`api@socialgridapi.social`](mailto:api@socialgridapi.social)
 - **Full REST Docs (34 Endpoints)**: https://socialgridapi.social/docs/
 - **OpenAPI 3.0.3 Spec**: https://socialgridapi.social/openapi.json
 - **MCP Server (Claude / Cursor / Codex)**: https://github.com/yuwan-cumian/socialgrid-mcp-server
@@ -100,6 +102,7 @@ Full normalized 9-provider comparison: https://socialgridapi.social/guides/insta
 
 ## Contact, Benchmark Keys & Custom Volume Discounts
 
+- **Telegram (Fastest)**: [`https://t.me/socialgridapi`](https://t.me/socialgridapi) (`@socialgridapi`)
 - **Direct Email**: [`api@socialgridapi.social`](mailto:api@socialgridapi.social) (3,000-call benchmark keys, prepaid top-ups from $10, 5M–50M+/mo volume discounts, dedicated 200 RPS tiers & agency sub-keys)
 - **Self-Serve 30s Free Key**: https://socialgridapi.social
 
