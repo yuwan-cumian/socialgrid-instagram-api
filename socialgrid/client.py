@@ -143,6 +143,13 @@ class SocialGridClient:
     def ig_search_posts(self, query: str, **kwargs: Any) -> dict[str, Any]:
         return self.request("POST", "/v1/instagram/search-posts", body={"query": query, **kwargs})
 
+    def ig_creator_contacts(self, username: str, *, include_bio_links: bool = True, include_cross_platform: bool = True) -> dict[str, Any]:
+        return self.request(
+            "POST",
+            "/v1/instagram/creator-contacts",
+            body={"username": username, "includeBioLinks": include_bio_links, "includeCrossPlatform": include_cross_platform},
+        )
+
     # --- Meta Ad Library ---
     def meta_ads_search(self, query: str, *, country: str = "US", limit: int = 20, **kwargs: Any) -> dict[str, Any]:
         return self.request("POST", "/v1/ads/meta/search", body={"query": query, "country": country, "limit": limit, **kwargs})

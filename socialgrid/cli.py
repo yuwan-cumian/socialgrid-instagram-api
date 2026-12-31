@@ -19,6 +19,8 @@ def main(argv: list[str] | None = None) -> int:
     p_reels.add_argument("username")
     p_country = sub.add_parser("ig-country", help="Fetch Instagram Account Based-In country")
     p_country.add_argument("target")
+    p_contacts = sub.add_parser("ig-contacts", help="Extract public Instagram creator emails, WhatsApp & bio links")
+    p_contacts.add_argument("username")
     p_ads = sub.add_parser("meta-ads", help="Search Meta Ad Library creatives")
     p_ads.add_argument("query")
     p_ads.add_argument("--country", default="US")
@@ -37,6 +39,8 @@ def main(argv: list[str] | None = None) -> int:
         res = client.ig_reels(args.username)
     elif args.cmd == "ig-country":
         res = client.ig_account_country(args.target)
+    elif args.cmd == "ig-contacts":
+        res = client.ig_creator_contacts(args.username)
     elif args.cmd == "meta-ads":
         res = client.meta_ads_search(args.query, country=args.country)
     elif args.cmd == "li-company":

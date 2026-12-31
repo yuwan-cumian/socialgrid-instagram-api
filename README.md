@@ -3,7 +3,8 @@
 Zero-dependency **Python** and **Node.js** clients, CLI, n8n workflow templates, and Claude Code / Codex `SKILL.md` for **[SocialGrid API](https://socialgridapi.social)** — a synchronous high-throughput REST API for public **Instagram**, **Meta Ad Library (EU DSA)**, **LinkedIn**, and **Facebook** data.
 
 - **Website & Instant 30s Free Test Key**: https://socialgridapi.social
-- **Full REST Docs (32 Endpoints)**: https://socialgridapi.social/docs/
+- **Direct Engineering, Sales & Volume Discounts**: [`api@socialgridapi.social`](mailto:api@socialgridapi.social)
+- **Full REST Docs (34 Endpoints)**: https://socialgridapi.social/docs/
 - **OpenAPI 3.0.3 Spec**: https://socialgridapi.social/openapi.json
 - **MCP Server (Claude / Cursor / Codex)**: https://github.com/yuwan-cumian/socialgrid-mcp-server
 - **Pricing**: Non-expiring credits from **$0.35 / 1,000 requests** (1M wholesale = $350, with custom multi-million volume discounts), up to **200 RPS**, **$0 billed on transient 429/502/503 errors**, and **3,000 free evaluation calls**.
@@ -14,6 +15,7 @@ Zero-dependency **Python** and **Node.js** clients, CLI, n8n workflow templates,
 
 | Capability | Details | Docs |
 | :--- | :--- | :--- |
+| **Instagram Email Finder & Creator Contacts** | Public business emails, bio emails, WhatsApp/phone & Linktree/Beacons contact URLs | [IG Email Finder API](https://socialgridapi.social/instagram-api/email-finder/) |
 | **Instagram Reels `save_count` & `share_count`** | Fetch bookmarks, shares, reposts, and IG vs FB cross-post splits | [Reels Saves API](https://socialgridapi.social/instagram-api/reels-save-count/) |
 | **Instagram Account Based-In Country** | Verified region, join date & username history up to 200 RPS | [Account Country API](https://socialgridapi.social/instagram-api/account-country/) |
 | **Carousel Slide-Level Usertags** | Exact `usertags` & `[x, y]` coordinates on every slide in `carousel_media[]` | [Carousel Tags API](https://socialgridapi.social/instagram-api/carousel-tags/) |
@@ -95,6 +97,11 @@ Import [`n8n/instagram-reels-and-country-workflow.json`](n8n/instagram-reels-and
 ## 2027 Provider Pricing Benchmark
 
 Full normalized 9-provider comparison: https://socialgridapi.social/guides/instagram-api-pricing-benchmark-2027/
+
+## Contact, Benchmark Keys & Custom Volume Discounts
+
+- **Direct Email**: [`api@socialgridapi.social`](mailto:api@socialgridapi.social) (3,000-call benchmark keys, prepaid top-ups from $10, 5M–50M+/mo volume discounts, dedicated 200 RPS tiers & agency sub-keys)
+- **Self-Serve 30s Free Key**: https://socialgridapi.social
 
 ## License
 

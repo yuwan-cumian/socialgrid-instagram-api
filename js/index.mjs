@@ -41,6 +41,9 @@ export class SocialGridClient {
   }
   igAccountCountry(target, countryOnly = true) { return this.request("GET", "/v1/info_about", { params: { username_or_id_or_url: target, country_only: countryOnly } }); }
   igPosts(target, paginationToken) { return this.request("GET", "/v1/posts", { params: { username_or_id_or_url: target, pagination_token: paginationToken } }); }
+  igCreatorContacts(username, { includeBioLinks = true, includeCrossPlatform = true } = {}) {
+    return this.request("POST", "/v1/instagram/creator-contacts", { body: { username, includeBioLinks, includeCrossPlatform } });
+  }
   metaAdsSearch(query, country = "US", limit = 20) { return this.request("POST", "/v1/ads/meta/search", { body: { query, country, limit } }); }
   metaEuTransparency(adId, country = "DE") { return this.request("POST", "/v1/ads/meta/eu-transparency", { body: { adId, country } }); }
   linkedinCompany(companySlug) { return this.request("POST", "/v1/linkedin/company", { body: { companySlug } }); }
