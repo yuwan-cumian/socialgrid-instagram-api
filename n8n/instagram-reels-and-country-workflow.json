@@ -1,0 +1,111 @@
+{
+  "name": "SocialGrid API \u2014 Instagram Reels save_count + Account Country Enricher",
+  "nodes": [
+    {
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        240,
+        300
+      ],
+      "parameters": {}
+    },
+    {
+      "name": "Set Creator Handle",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3,
+      "position": [
+        460,
+        300
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "name": "username",
+              "value": "nike",
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Fetch Instagram Reels (save_count & share_count)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        700,
+        220
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.socialgridapi.social/v1/instagram/reels",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_SOCIALGRID_API_KEY"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\"username\":\"{{ $json.username }}\",\"includeSaves\":true,\"includeShares\":true}"
+      }
+    },
+    {
+      "name": "Fetch Account Based-In Country",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        700,
+        400
+      ],
+      "parameters": {
+        "method": "GET",
+        "url": "=https://api.socialgridapi.social/v1/info_about?username_or_id_or_url={{ $json.username }}&country_only=true",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "Bearer YOUR_SOCIALGRID_API_KEY"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Set Creator Handle",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set Creator Handle": {
+      "main": [
+        [
+          {
+            "node": "Fetch Instagram Reels (save_count & share_count)",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Fetch Account Based-In Country",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

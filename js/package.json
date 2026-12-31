@@ -1,0 +1,16 @@
+{
+  "name": "socialgrid-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Node.js 18+ client for SocialGrid API (Instagram, Meta Ad Library EU DSA, LinkedIn & Facebook REST API)",
+  "main": "index.mjs",
+  "license": "MIT",
+  "homepage": "https://socialgridapi.social",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yuwan-cumian/socialgrid-instagram-api.git"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "socialgrid-api"
+version = "1.0.0"
+description = "Zero-dependency Python SDK & CLI for SocialGrid API: public Instagram (Reels save_count, Account country, slide tags), Meta Ad Library (EU DSA), LinkedIn & Facebook REST data."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "SocialGrid API", email = "api@socialgridapi.social"}]
+keywords = ["instagram-api", "instagram-reels", "meta-ad-library", "linkedin-api", "facebook-api", "social-media-api", "rest-client"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://socialgridapi.social"
+Documentation = "https://socialgridapi.social/docs/"
+Repository = "https://github.com/yuwan-cumian/socialgrid-instagram-api"
+
+[project.scripts]
+socialgrid = "socialgrid.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["socialgrid*"]
